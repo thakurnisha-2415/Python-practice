@@ -1,0 +1,17 @@
+emp_id,emp_name,department,salary,city
+101,Rahul,IT,50000.0,Delhi
+102,Amit,HR,40000.0,Noida
+103,Priya,Finance,60000.0,Gurgaon
+104,Neha,IT,55000.0,Delhi
+105,Rohit,Sales,45000.0,Mumbai
+106,Anjali,HR,42000.0,Noida
+107,Vikas,IT,52000.0,Delhi
+108,Pooja,Finance,65000.0,Gurgaon
+109,Karan,Sales,48000.0,Mumbai
+110,Simran,IT,58000.0,Delhi
+111,Arjun,HR,41000.0,Noida
+112,Meena,Finance,62000.0,Gurgaon
+115,Deepak,IT,53000.0,Delhi
+116,Kavya,HR,43000.0,Noida
+117,Manish,Finance,61000.0,Gurgaon
+118,Sneha,Sales,47000.0,Mumbai
